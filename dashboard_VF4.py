@@ -96,10 +96,10 @@ def surf_verdict(score):
     if score is None:
         return ""
     if score < 40:
-        return "Flat & messy 😴"
+        return "Flat & messy "
     elif score < 70:
-        return "Rideable 🤙"
-    return "EPIC SESSION 🏄‍♂️🔥"
+        return "Rideable "
+    return "EPIC SESSION "
 
 verdict = surf_verdict(average_score)
 
@@ -121,7 +121,7 @@ with col_left:
     if image_path:
         st.image(
             image_path,
-            caption=verdict.replace('🏄‍♂️🔥', '').replace('🤙', '').replace('😴', ''),
+            caption=verdict,
             width=450,
         )
     else:
